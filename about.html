@@ -1,21 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>El Chaparro homepage</title>
-    <link rel="stylesheet" href="main-artpage.css">
-    <script src="el-chaparro.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>El Chaparro homepage</title>
+ <link rel="stylesheet" href="main-artpage.css">
+  <script src="el-chaparro.js"></script>
 
 </head>
 <body>
-    <header>
+<!-- here I have my first thing i made with js i wanted to ass the img of the chaparrp logo but then click on it will cheange inti text -->
 
-        <div id="logo" onclick="changeLogo()">
-            <img id="logoImage" src="el chaparro logo.png" alt="El Chaparro logo">
-             <h1 id="logoText">El Chaparro Tex-Mex Cantina</h1>
-        </div>
-
+ <div id="logo" onclick="changeLogo()">
+ <img id="logoImage" src="el chaparro logo.png" alt="El Chaparro logo">
+ <h1 id="logoText">El Chaparro Tex-Mex Cantina</h1>
+ </div>
+<!-- i made a menu bar useing nav to link of the othet pages so its easer to get too -->
 <nav>
 <a href="main-page.html">Home</a>
 <a href="menu.html">Menu</a>
@@ -23,48 +23,38 @@
 <a href="contact.html">Contact Us</a>
 <a href="follow.html">Follow Us</a>
 </nav>
-
+<!-- I made this About Us page to give customers more information about the restaurant. -->
+<!-- I used a Read More button so I can add more information without making the page look too crowded. -->
  <h1>All About Us</h1>
+  <section class="story">
 
-    <section class="story">
-
-  <h2>Our Story</h2>
-
+ <h2>Our Story</h2>
   <p>
    El Chaparro has been a family-owned restaurant since 2008.
   We take pride in serving good food, providing good service,
-     and making everyone who walks through our doors feel welcome.    </p>
-   <p>       We always try to treat our customers the same way we would
-      want our own family to be treated.
-        </p>
-
+   and making everyone who walks through our doors feel welcome.    </p>
+   <p>  We always try to treat our customers the same way we would want our own family to be treated. </p>
 
         <!-- Hidden part of the story -->
-
         <div id="moreStory">
-
+            <p>    We love being part of special moments with our customers. When someone celebrates a birthday with us, our staff loves
+ to sing Happy Birthday and help make the celebration special.Birthday guests may receive a complimentary dessert or,for eligible adults, a celebratory shot.
+        </p>
+<!-- i wanted some text to show but if the person who was reading wanted to know more i wanted to add a read more button -->
             <p>
-                We love being part of special moments with our customers.
-                When someone celebrates a birthday with us, our staff loves
-                to sing Happy Birthday and help make the celebration special.
-                Birthday guests may receive a complimentary dessert or,
-                for eligible adults, a celebratory shot.
-            </p>
-
-            <p>
-                We also work hard to keep our restaurant clean, safe,
+               We also work hard to keep our restaurant clean, safe,
                 and professional. We always aim for health inspection
                 scores of 90 or higher, and this year we are proud to
                 have received a score of 100.
             </p>
-
+<!-- this click on some more text show up into the box to read and if click again it will hide the extra text -->
             <p>
                 At El Chaparro, you are more than just another customer.
                 When you walk through our doors, you are part of our family.
             </p>
 
         </div>
-
+<!-- this is the button that sends over to js to show more or less text -->
         <button id="storyButton" onclick="toggleStory()">
             Read More
         </button>
@@ -72,11 +62,13 @@
     </section>
 
   <hr>
-        <hr>
+  <hr>
+  <!-- this is a other slideshow to see the staff that works at the restaurant -->
+  <!-- sildeshow two -->
       <div class="slideshow slidesabout">
 
     <button onclick="previousImageabout()"></button>
-
+<!-- for this silde id i added "about" at the end so it does mix up with the other one i have-->
     <img id="slideabout"
          src="restaurant_staff_group.jpg"
          alt="Slideshow Image">
@@ -86,10 +78,10 @@
 </div>
 <hr>
 <hr>
-
+<!-- i wanted to add something more to this page so i wanted to add a fun fact section where it will show facts of the restaurant -->
     <section class="facts">
 
-        <h2>Quick Facts</h2>
+        <h2>Fun Facts</h2>
 
         <p id="factText">
             Click the button to learn something about us!

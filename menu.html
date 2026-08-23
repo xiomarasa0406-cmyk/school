@@ -10,7 +10,6 @@
 
 </head>
 <body>
-    <header>
 
         <div id="logo" onclick="changeLogo()">
             <img id="logoImage" src="el chaparro logo.png" alt="El Chaparro logo">
@@ -25,236 +24,264 @@
 <a href="follow.html">Follow Us</a>
 </nav>
 
+<hr>
+<hr>
+<input
+    type="text"
+    id="menuSearch"
+    placeholder="Search chicken, tacos, quesadillas..."
+    onkeyup="searchMenu()"
+>
+
+<button onclick="clearSearch()">
+    Clear Search
+</button>
+
+<p id="searchMessage"></p>
+
+
+<!-- RANDOM FOOD BUTTON -->
+
+<button onclick="randomFood()">
+    Pick Something For Me
+</button>
+
+<p id="randomMessage"></p>
 
 
 
+<!-- CATEGORY BUTTONS -->
 
-      <h1>Our Menu</h1>
+<div class="categories">
 
-    <p class="menu-intro">
-        Take a look at some of our favorites!
-    </p>
+    <button onclick="showCategory('all')">
+        All
+    </button>
+
+    <button onclick="showCategory('appetizer')">
+        Appetizers
+    </button>
+
+    <button onclick="showCategory('soup')">
+        Soups & Salads
+    </button>
+
+    <button onclick="showCategory('taco')">
+        Tacos
+    </button>
+
+    <button onclick="showCategory('quesadilla')">
+        Quesadillas
+    </button>
+
+    <button onclick="showCategory('fajita')">
+        Fajitas
+    </button>
+
+    <button onclick="showCategory('specialty')">
+        Specialties
+    </button>
+
+</div>
 
 
-    <!-- SEARCH BAR -->
 
-    <input
-        type="text"
-        id="menuSearch"
-        placeholder="Search chicken, tacos, quesadillas..."
-        onkeyup="searchMenu()"
-    >
+<!-- MENU ITEMS -->
+
+<div class="menu-container">
 
 
-    <!-- CATEGORY BUTTONS -->
+    <!-- APPETIZERS -->
 
-    <div class="categories">
+    <div class="menu-item appetizer">
 
-        <button onclick="showCategory('all')">All</button>
+        <h2>Cheese Dip</h2>
 
-        <button onclick="showCategory('appetizer')">
-            Appetizers
-        </button>
+        <p>4oz</p>
+        <p class="price">$0.00</p>
 
-        <button onclick="showCategory('soup')">
-            Soups & Salads
-        </button>
+        <p>8oz</p>
+        <p class="price">$0.00</p>
 
-        <button onclick="showCategory('taco')">
-            Tacos
-        </button>
-
-        <button onclick="showCategory('quesadilla')">
-            Quesadillas
-        </button>
-
-        <button onclick="showCategory('fajita')">
-            Fajitas
-        </button>
-
-        <button onclick="showCategory('specialty')">
-            Specialties
-        </button>
+        <p>16oz</p>
+        <p class="price">$0.00</p>
 
     </div>
 
 
-    <!-- MENU ITEMS -->
+    <div class="menu-item appetizer">
 
-    <div class="menu-container">
+        <h2>Salsa</h2>
 
+        <p>4oz</p>
+        <p class="price">$0.00</p>
 
-        <!-- APPETIZER -->
+        <p>8oz</p>
+        <p class="price">$0.00</p>
 
-        <div class="menu-item appetizer">
+        <p>16oz</p>
+        <p class="price">$0.00</p>
 
-            <h2>Cheese Dip</h2>
-
-<p> 4oz </p>
-            <p class="price">$0.00</p>
-            <p> 8oz </p>
-            <p class="price">$0.00</p>
-            <p> 16oz </p>
-            <p class="price">$0.00</p>
-        
-        </div>
-<div class="menu-item appetizer">
-
-            <h2>Salsa</h2>
-
-<p> 4oz </p>
-            <p class="price">$0.00</p>
-            <p> 8oz </p>
-            <p class="price">$0.00</p>
-            <p> 16oz </p>
-            <p class="price">$0.00</p>
-            
-
-        </div>
-<div class="menu-item appetizer">
-
-            <h2>wings</h2>
-            <img src="restaurant_wings.jpg">
-
-<p> 12 wings  </p>
-            <p class="price">$0.00</p>
-           <p> 24 wings </p>
-           <p class="price">$0.00</p>
-
-        </div>
-    
+    </div>
 
 
-        <!-- SOUP / SALAD -->
+    <div class="menu-item appetizer">
 
-        <div class="menu-item soup">
+        <h2>Wings</h2>
 
-            <h2>Chicken Salad</h2>
-            <img src="restaurant_chicken_salad.jpg">
+        <img src="restaurant_wings.jpg" alt="Wings">
 
-            <p>
-                Fresh salad topped with grilled or fried chicken.
-            </p>
-<p>Grill Chicken Salad</p>
-            <p class="price">$0.00</p>
-            <p>Fried chicken Salad</p>
-            <p class="price">$0.00</p>
+        <p>12 Wings</p>
+        <p class="price">$0.00</p>
 
-        </div>
-
-
-        <!-- TACO -->
-
-        <div class="menu-item taco">
-
-            <h2>Chicken Tacos</h2>
-
-            <p>
-                Tacos filled with grilled chicken and cheese, luttece.
-            </p>
-
-            <p class="price">$0.00</p>
-
-        </div>
-         <div class="menu-item taco">
-
-            <h2>Asada Tacos</h2>
-
-            <p>
-                Tacos filled with grilled asada and onion , cilantor.
-            </p>
-
-            <p class="price">$0.00</p>
-
-        </div>
-
-        <div class="menu-item taco">
-
-            <h2>Asada Tacos</h2>
-
-            <p>
-                Tacos filled with grilled asada and onion , cilantor.
-            </p>
-
-            <p class="price">$0.00</p>
-
-        </div>
-
-
-        <!-- QUESADILLA -->
-
-        <div class="menu-item quesadilla">
-
-            <h2>Chicken Quesadilla</h2>
-
-            <p>
-                Flour tortilla filled with grilled chicken
-                and melted cheese.
-            </p>
-
-            <p class="price">$0.00</p>
-
-        </div>
-
-
-        <!-- FAJITAS -->
-
-        <div class="menu-item fajita">
-
-            <h2>Sizzling Fajitas</h2>
-            <img src="fajtas.png" alt="Sizzling Fajitas">
-
-            <p>
-                Served with onions, bell peppers, tomatoes,
-                rice and beans.
-            </p>
-
-            <p class="price">$0.00</p>
-
-        </div>
-
-
-        <!-- SPECIALTY -->
-
-        <div class="menu-item specialty">
-
-            <h2>Arroz con Pollo</h2>
-            <img src="arroz-con-pollo.png" alt="Arroz con Pollo">
-
-            <p>
-                Grilled chicken served over rice and
-                topped with cheese.
-            </p>
-
-            <p class="price">$0.00</p>
-
-        </div>
-          <div class="menu-item specialty">
-
-            <h2>House Special</h2>
-<img src="hsp.png">
-            <p>
-               Rice with jalapeños, mushrooms, and onions with your choice
-        of steak, chicken, or shrimp
-            </p>
-
-            <p class="price">$0.00</p>
-
-        </div>
-
+        <p>24 Wings</p>
+        <p class="price">$0.00</p>
 
     </div>
 
 
 
+    <!-- SOUPS AND SALADS -->
+
+    <div class="menu-item soup">
+
+        <h2>Chicken Salad</h2>
+
+        <img
+            src="restaurant_chicken_salad.jpg"
+            alt="Chicken Salad"
+        >
+
+        <p>
+            Fresh salad topped with grilled or fried chicken.
+        </p>
+
+        <p>Grilled Chicken Salad</p>
+        <p class="price">$0.00</p>
+
+        <p>Fried Chicken Salad</p>
+        <p class="price">$0.00</p>
+
+    </div>
 
 
 
+    <!-- TACOS -->
+
+    <div class="menu-item taco">
+
+        <h2>Chicken Tacos</h2>
+
+        <p>
+            Tacos filled with grilled chicken,
+            cheese, and lettuce.
+        </p>
+
+        <p class="price">$0.00</p>
+
+    </div>
+
+
+    <div class="menu-item taco">
+
+        <h2>Asada Tacos</h2>
+
+        <p>
+            Tacos filled with grilled asada,
+            onion, and cilantro.
+        </p>
+
+        <p class="price">$0.00</p>
+
+    </div>
 
 
 
+    <!-- QUESADILLAS -->
+
+    <div class="menu-item quesadilla">
+
+        <h2>Chicken Quesadilla</h2>
+
+        <p>
+            Flour tortilla filled with grilled chicken
+            and melted cheese.
+        </p>
+
+        <p class="price">$0.00</p>
+
+    </div>
 
 
-    </main>
+
+    <!-- FAJITAS -->
+
+    <div class="menu-item fajita">
+
+        <h2>Sizzling Fajitas</h2>
+
+        <img
+            src="fajtas.png"
+            alt="Sizzling Fajitas"
+        >
+
+        <p>
+            Served with onions, bell peppers,
+            tomatoes, rice and beans.
+        </p>
+
+        <p class="price">$0.00</p>
+
+    </div>
+
+
+
+    <!-- SPECIALTIES -->
+
+    <div class="menu-item specialty">
+
+        <h2>Arroz con Pollo</h2>
+
+        <img
+            src="arroz-con-pollo.png"
+            alt="Arroz con Pollo"
+        >
+
+        <p>
+            Grilled chicken served over rice
+            and topped with cheese.
+        </p>
+
+        <p class="price">$0.00</p>
+
+    </div>
+
+
+    <div class="menu-item specialty">
+
+        <h2>House Special</h2>
+
+        <img
+            src="hsp.png"
+            alt="House Special"
+        >
+
+        <p>
+            Rice with jalapeños, mushrooms, and onions
+            with your choice of steak, chicken, or shrimp.
+        </p>
+
+        <p class="price">$0.00</p>
+
+    </div>
+
+
+</div>
+
+
+<hr>
+
+<hr>
+
 </body>
 </html>

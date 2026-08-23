@@ -9,9 +9,8 @@
 
 </head>
 <body>
-    <header>
 
-        <div id="logo" onclick="changeLogo()">
+ <div id="logo" onclick="changeLogo()">
             <img id="logoImage" src="el chaparro logo.png" alt="El Chaparro logo">
              <h1 id="logoText">El Chaparro Tex-Mex Cantina</h1>
         </div>
@@ -24,32 +23,27 @@
 <a href="follow.html">Follow Us</a>
 </nav>
 
-
+<hr>
+<hr>
 
 <section class="contact">
 
     <h1>Contact Us</h1>
 
     <img src="restaurant_interior_3.jpg"
-         alt="Restaurant"
-         class="contactPicture"
-         >
-
-
-
-
+       alt="Restaurant"
+       class="contactPicture"
+        >
     <br>
-
+<hr>
     <button onclick="showContact()">
-        Show Contact Info
+       Show Contact Info
     </button>
 
     <div id="contactDetails" style="display: none;">
-
         <p>Phone: 470-441-5332
-
+            <br>
         <p>Address:6193 US-278 W, Covington, GA 30014</p>
-
     </div>
 
     <br>
@@ -57,7 +51,30 @@
     <button onclick="openMap()">
         Open Google Maps
     </button>
-
+<hr>
 </section>
+<button id="hoursButton" onclick="showHours()">
+    Show Restaurant Hours
+</button>
+
+<div id="restaurantHours">
+
+    <h2>Restaurant Hours</h2>
+
+    <p>Monday: 11:00 AM - 10:00 PM</p>
+
+    <p>Tuesday: 11:00 AM - 10:00 PM</p>
+
+    <p>Wednesday: 11:00 AM - 10:00 PM</p>
+
+    <p>Thursday: 11:00 AM - 10:00 PM</p>
+
+    <p>Friday: 11:00 AM - 11:00 PM</p>
+
+    <p>Saturday: 11:00 AM - 11:00 PM</p>
+
+    <p>Sunday: 11:00 AM - 10:00 PM</p>
+
+</div>
 </body>
 </html>
