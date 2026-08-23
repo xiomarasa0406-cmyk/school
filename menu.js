@@ -6,6 +6,9 @@ function searchMenu() {
     let items =
         document.getElementsByClassName("menu-item");
 
+    let message =
+        document.getElementById("searchMessage");
+
 
     for (let i = 0; i < items.length; i++) {
 
@@ -27,9 +30,47 @@ function searchMenu() {
 
     }
 
+
+    if (search == "") {
+
+        message.textContent = "";
+
+    }
+
+    else {
+
+        message.textContent =
+            "Showing results for: " + search;
+
+    }
+
 }
 
 
+
+// CLEAR SEARCH
+
+function clearSearch() {
+
+    document.getElementById("menuSearch").value = "";
+
+    document.getElementById("searchMessage").textContent = "";
+
+    let items =
+        document.getElementsByClassName("menu-item");
+
+
+    for (let i = 0; i < items.length; i++) {
+
+        items[i].style.display = "block";
+
+    }
+
+}
+
+
+
+// CATEGORY BUTTONS
 
 function showCategory(category) {
 
@@ -61,5 +102,42 @@ function showCategory(category) {
         }
 
     }
+
+}
+
+
+
+// RANDOM FOOD
+
+let foodChoices = [
+
+    "Cheese Dip",
+
+    "Wings",
+
+    "Chicken Salad",
+
+    "Chicken Tacos",
+
+    "Asada Tacos",
+
+    "Chicken Quesadilla",
+
+    "Sizzling Fajitas",
+
+    "Arroz con Pollo",
+
+    "House Special"
+
+];
+
+
+function randomFood() {
+
+    let randomNumber =
+        Math.floor(Math.random() * foodChoices.length);
+
+    document.getElementById("randomMessage").textContent =
+        "You should try: " + foodChoices[randomNumber];
 
 }
