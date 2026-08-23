@@ -4,6 +4,14 @@ body {
     margin: 0;
     padding: 0;
 }
+p{
+    color: #2f00ff;
+    text-align: center;
+    margin-top: 25px;
+    font-size: 20px;
+    font-family: 'Arial Black', sans-serif;
+
+}
 #logo
 {
     display: flex;
@@ -57,7 +65,7 @@ h2 {
     color: #2f00ff;
     text-align: center;
     margin-top: 60px;
-    font-size: 50px;
+    font-size: 45px;
     font-weight: bold;
     font-family: 'Arial Black', sans-serif;
  
@@ -216,4 +224,83 @@ footer p {
 
 .footer-social a:hover {
     text-decoration: underline;
+}
+
+
+.story,
+.facts {
+    width: 70%;
+    margin: 40px auto;
+    padding: 25px;
+
+    background-color: #fff3dc;
+
+    border: 3px solid #f4b400;
+    border-radius: 10px;
+}
+
+.story p {
+    line-height: 1.6;
+}
+
+#moreStory {
+    display: none;
+}
+
+h1  {
+text-align:center;
+font-size: 50px;
+color: #5500ff;
+}
+
+
+.contact img {
+    width: 750px;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+
+.contact button {
+    display: block;
+    margin: 20px auto;
+    background-color: #faffb1;
+width: 50%;
+    padding: 25px;
+    border: 3px solid #f4b400;
+    border-radius: 10px;
+}
+
+/* FOLLOW US */
+
+.follow-page {
+    text-align: center;
+    padding: 34px;
+}
+
+.social-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.social-card {
+    width: 255px;
+    padding: 20px;
+    background-color: #fff3dc;
+    border: 3px solid #fe0fc2;
+    border-radius: 12px;
+}
+
+.social-card button {
+    background-color: #f4009b;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.social-card button:hover {
+    background-color: #f41697;
+    color: white;
 }

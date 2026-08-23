@@ -24,25 +24,82 @@
 <a href="follow.html">Follow Us</a>
 </nav>
 
+ <h1>All About Us</h1>
+
+    <section class="story">
+
+  <h2>Our Story</h2>
+
+  <p>
+   El Chaparro has been a family-owned restaurant since 2008.
+  We take pride in serving good food, providing good service,
+     and making everyone who walks through our doors feel welcome.    </p>
+   <p>       We always try to treat our customers the same way we would
+      want our own family to be treated.
+        </p>
 
 
+        <!-- Hidden part of the story -->
 
+        <div id="moreStory">
 
-    </header>
+            <p>
+                We love being part of special moments with our customers.
+                When someone celebrates a birthday with us, our staff loves
+                to sing Happy Birthday and help make the celebration special.
+                Birthday guests may receive a complimentary dessert or,
+                for eligible adults, a celebratory shot.
+            </p>
 
+            <p>
+                We also work hard to keep our restaurant clean, safe,
+                and professional. We always aim for health inspection
+                scores of 90 or higher, and this year we are proud to
+                have received a score of 100.
+            </p>
 
-    <main>
+            <p>
+                At El Chaparro, you are more than just another customer.
+                When you walk through our doors, you are part of our family.
+            </p>
 
+        </div>
 
+        <button id="storyButton" onclick="toggleStory()">
+            Read More
+        </button>
 
+    </section>
 
+  <hr>
+        <hr>
+      <div class="slideshow slidesabout">
 
+    <button onclick="previousImageabout()"></button>
 
+    <img id="slideabout"
+         src="restaurant_staff_group.jpg"
+         alt="Slideshow Image">
 
+    <button onclick="nextImageabout()"></button>
 
+</div>
+<hr>
+<hr>
 
+    <section class="facts">
 
+        <h2>Quick Facts</h2>
 
-    </main>
+        <p id="factText">
+            Click the button to learn something about us!
+        </p>
+
+        <button onclick="showFact()">
+            Show Me a Fact
+        </button>
+
+    </section>
+
 </body>
 </html>
