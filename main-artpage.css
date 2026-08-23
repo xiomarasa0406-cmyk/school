@@ -54,6 +54,26 @@ nav a:hover {
     color: rgb(93, 136, 255);
 }
 
+/* BACK TO TOP BUTTON */
+
+.top-button {
+    background-color: #f4b400;
+    border: none;
+    border-radius: 8px;
+
+    padding: 12px 25px;
+    margin: 40px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+.top-button:hover {
+    background-color: #d94b3d;
+    color: white;
+} 
+
 hr {
     border: 3px solid #ff4d00;
     margin: 20px auto;

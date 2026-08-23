@@ -4,7 +4,13 @@ function changeLogo() {
 }
 
 
+// BACK TO TOP
 
+function backToTop() {
+
+    window.scrollTo(0, 0);
+
+} 
 let pictures=[
     "restaurant_staff_photo_4.jpg",
     "restaurant_interior.jpg",
@@ -177,6 +183,34 @@ function openSocial(site) {
         message.textContent = "Opening our TikTok!";
 
         window.open("https://www.tiktok.com/@elchaparrocov?is_from_webapp=1&sender_device=pc");
+
+    }
+
+}
+// SHOW AND HIDE RESTAURANT HOURS
+
+function showHours() {
+
+    let hours =
+        document.getElementById("restaurantHours");
+
+    let button =
+        document.getElementById("hoursButton");
+
+
+    if (hours.style.display === "block") {
+
+        hours.style.display = "none";
+
+        button.textContent = "Show Restaurant Hours";
+
+    }
+
+    else {
+
+        hours.style.display = "block";
+
+        button.textContent = "Hide Restaurant Hours";
 
     }
 
