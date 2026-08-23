@@ -141,3 +141,22 @@ function randomFood() {
         "You should try: " + foodChoices[randomNumber];
 
 }
+// MAKES FOOD PICTURES BIGGER WHEN CLICKED
+
+function makeBigger(image) {
+
+    if (image.style.transform === "scale(1.9)") {
+
+        image.style.transform = "scale(1)";
+        image.style.zIndex = "1";
+
+    }
+
+    else {
+
+        image.style.transform = "scale(1.9)";
+        image.style.zIndex = "10";
+
+    }
+
+}

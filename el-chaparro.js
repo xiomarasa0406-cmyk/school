@@ -10,7 +10,7 @@ function backToTop() {
 
     window.scrollTo(0, 0);
 
-} 
+}
 let pictures=[
     "restaurant_staff_photo_4.jpg",
     "restaurant_interior.jpg",
