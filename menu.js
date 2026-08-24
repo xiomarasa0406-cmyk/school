@@ -111,23 +111,50 @@ function showCategory(category) {
 
 let foodChoices = [
 
-    "Cheese Dip",
+    {
+        name: "Cheese Dip",
+        category: "Appetizer"
+    },
 
-    "Wings",
+    {
+        name: "Wings",
+        category: "Appetizer"
+    },
 
-    "Chicken Salad",
+    {
+        name: "Chicken Salad",
+        category: "Soup and Salad"
+    },
 
-    "Chicken Tacos",
+    {
+        name: "Chicken Tacos",
+        category: "Taco"
+    },
 
-    "Asada Tacos",
+    {
+        name: "Asada Tacos",
+        category: "Taco"
+    },
 
-    "Chicken Quesadilla",
+    {
+        name: "Chicken Quesadilla",
+        category: "Quesadilla"
+    },
 
-    "Sizzling Fajitas",
+    {
+        name: "Sizzling Fajitas",
+        category: "Fajita"
+    },
 
-    "Arroz con Pollo",
+    {
+        name: "Arroz con Pollo",
+        category: "Specialty"
+    },
 
-    "House Special"
+    {
+        name: "House Special",
+        category: "Specialty"
+    }
 
 ];
 
@@ -137,8 +164,11 @@ function randomFood() {
     let randomNumber =
         Math.floor(Math.random() * foodChoices.length);
 
+    let selectedFood = foodChoices[randomNumber];
+
     document.getElementById("randomMessage").textContent =
-        "You should try: " + foodChoices[randomNumber];
+        "You should try: " + selectedFood.name +
+        " | Category: " + selectedFood.category;
 
 }
 // MAKES FOOD PICTURES BIGGER WHEN CLICKED
