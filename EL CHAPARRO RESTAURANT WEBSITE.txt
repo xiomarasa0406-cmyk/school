@@ -1,0 +1,140 @@
+EL CHAPARRO RESTAURANT WEBSITE
+Final JavaScript Project
+
+xiomara sanchez
+PROJECT DESCRIPTION
+
+This project is a multi-page restaurant website created using HTML, CSS,
+and JavaScript. The purpose of the website is to help customers learn about
+the restaurant, view menu items, find contact and location information,
+and visit the restaurant's social media pages.
+
+All pages are connected through a navigation menu. The website starts with
+main-page.html, and users can visit the Menu, About Us, Contact Us, or
+Follow Us pages in any order.
+
+PROJECT FILES
+main-page.html
+The main Home page. It includes the navigation menu, slideshow, Top Sellers,
+restaurant information, location, and social media information.
+
+about.html
+The About Us page. It includes the restaurant's story, facts, and a
+slideshow with restaurant, staff, and customer pictures.
+
+menu.html
+The Menu page. It contains restaurant items, pictures, a search bar,
+category filters, random food selection, and interactive pictures.
+
+contact.html
+The Contact Us page. It includes the phone number, location, business
+hours, and a button connected to Google Maps.
+
+follow.html
+The Follow Us page. It contains links to the restaurant's social media
+pages.
+
+main-artpage.css
+Controls the design and layout of the main website pages.
+
+menu.css
+Controls the design, cards, pictures, search area, and buttons on the
+Menu page.
+
+el-chaparro.js
+Contains the JavaScript functions used throughout the main website.
+
+menu.js
+Contains JavaScript functions specifically used for the Menu page.
+
+WEBSITE FEATURES
+
+HOME PAGE
+
+The Home page is the starting point of the website. It includes a
+JavaScript slideshow, Top Sellers displayed using cards, restaurant
+information, and links to other pages.
+
+
+MENU PAGE
+
+The Menu page displays different restaurant items using cards. Some items
+also include pictures.
+
+The search bar uses JavaScript to search through menu items and display
+items that match what the user types. Category buttons can also filter the
+menu.
+
+The page also includes a random food suggestion. JavaScript objects store
+information about the food choices, including their names and categories.
+
+Menu pictures can be clicked to make them larger and clicked again to
+return them to their normal size. A Back to Top feature is also included.
+
+
+ABOUT US PAGE
+
+The About Us page includes the restaurant's story, facts, and pictures.
+A Read More feature can show or hide additional information.
+
+The slideshow uses an array of image filenames. JavaScript keeps track of
+the current image and allows the user to move forward or backward through
+the pictures.
+
+
+FOLLOW US PAGE
+
+The Follow Us page contains links to the restaurant's social media pages.
+The buttons take the user to the correct social media website.
+
+
+CONTACT US PAGE
+
+The Contact Us page contains the restaurant's phone number, location, and
+business hours. Interactive buttons can display information and open the
+restaurant's location in Google Maps.
+
+JAVASCRIPT
+JavaScript is used throughout the website to make it interactive.
+
+The project includes:
+
+- Slideshows
+- Menu searching and filtering
+- Random food selection
+- Arrays and objects
+- Loops and reusable functions
+- Show and hide features
+- Click-to-enlarge menu pictures
+- Back to Top feature
+- Social media links
+- Google Maps location feature
+
+HOW TO INSTALL
+1. Download the complete El Chaparro project folder.
+
+2. Keep all HTML, CSS, JavaScript, PNG, and JPG files together in the
+   same folder.
+
+3. Do not rename or separate the files because they are linked together.
+
+4. No additional software is required. The website can run in a modern
+   web browser such as Google Chrome or Microsoft Edge.
+
+HOW TO START
+
+1. Open the El Chaparro project folder.
+
+2. Find main-page.html.
+
+3. Double click main-page.html.
+
+4. The Home page will open in your web browser.
+
+5. Use the navigation menu to visit the other pages and interact with
+   the website.
+
+TESTING
+
+The website was tested using Google Chrome and Microsoft Edge. It was also
+uploaded to GitHub and tested using GitHub HTML Preview.
